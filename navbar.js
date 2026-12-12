@@ -230,7 +230,7 @@ customElements.define('main-footer', MainFooter);
  * Nothing is loaded until the visitor accepts; the choice is stored in
  * localStorage and can be changed from "Cookie settings" in the footer.
  * ------------------------------------------------------------------ */
-const GA_MEASUREMENT_ID = '';
+const GA_MEASUREMENT_ID = 'G-85CYWW5KTX';
 const CB_CONSENT_KEY = 'cb-analytics-consent'; // 'granted' | 'denied'
 
 function cbLoadAnalytics() {
