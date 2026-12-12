@@ -136,7 +136,7 @@ async function runTests() {
         // Test 12: MainFooter company description
         let companyDesc = footerElement.querySelector('p.text-slate-500');
         assert.ok(companyDesc, "Company description should be present");
-        assert.ok(companyDesc.textContent.includes('A premier construction firm dedicated to transforming architectural visions'), "Company description text should match");
+        assert.ok(companyDesc.textContent.includes('A Lagos-based construction and project management company'), "Company description text should match");
         console.log("✅ Test 12 Passed: Company description text");
 
     } catch (error) {
