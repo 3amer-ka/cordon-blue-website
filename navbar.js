@@ -170,7 +170,7 @@ class MainFooter extends HTMLElement {
                             </p>
                         </div>
                         <nav aria-label="Quick Links">
-                            <h3 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-widest text-xs">Quick Links</h3>
+                            <h2 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-widest text-xs">Quick Links</h2>
                             <ul class="space-y-4 text-sm lg:text-base font-medium">
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="index.html">Home</a></li>
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="about.html">About Us</a></li>
@@ -179,7 +179,7 @@ class MainFooter extends HTMLElement {
                             </ul>
                         </nav>
                         <nav aria-label="Company Links">
-                            <h3 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-widest text-xs">Company</h3>
+                            <h2 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-widest text-xs">Company</h2>
                             <ul class="space-y-4 text-sm lg:text-base font-medium">
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="why-choose-us.html">Why Choose Us</a></li>
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="contact.html">Contact Us</a></li>
@@ -188,7 +188,7 @@ class MainFooter extends HTMLElement {
                             </ul>
                         </nav>
                         <address class="not-italic">
-                            <h3 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-widest text-xs">Contact Info</h3>
+                            <h2 class="font-bold text-slate-900 dark:text-white mb-6 uppercase tracking-widest text-xs">Contact Info</h2>
                             <ul class="space-y-4 text-sm lg:text-base">
                                 <li class="flex items-start gap-3">
                                     <span class="material-symbols-outlined text-primary text-xl" aria-hidden="true">&#xF1DB;</span>
