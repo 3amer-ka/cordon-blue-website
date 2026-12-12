@@ -119,8 +119,8 @@ async function runTests() {
 
         // Test 10: MainFooter company links
         let companyLinks = footerElement.querySelectorAll('nav[aria-label="Company Links"] a');
-        let expectedCompanyLinks = ['Why Choose Us', 'Contact Us', 'Privacy Policy', 'Terms of Service'];
-        assert.strictEqual(companyLinks.length, 4, "There should be exactly 4 company links");
+        let expectedCompanyLinks = ['Why Choose Us', 'Contact Us', 'Privacy Policy', 'Terms of Service', 'Cookie settings'];
+        assert.strictEqual(companyLinks.length, 5, "There should be exactly 5 company links");
         for (let i = 0; i < expectedCompanyLinks.length; i++) {
             assert.strictEqual(companyLinks[i].textContent.trim(), expectedCompanyLinks[i], `Company link ${i} should be ${expectedCompanyLinks[i]}`);
         }
