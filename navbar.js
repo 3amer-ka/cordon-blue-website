@@ -185,6 +185,7 @@ class MainFooter extends HTMLElement {
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="contact.html">Contact Us</a></li>
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="privacy.html">Privacy Policy</a></li>
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="terms.html">Terms of Service</a></li>
+                                <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="privacy.html#cookies" data-cookie-settings>Cookie settings</a></li>
                             </ul>
                         </nav>
                         <address class="not-italic">
@@ -221,3 +222,101 @@ class MainFooter extends HTMLElement {
 }
 
 customElements.define('main-footer', MainFooter);
+
+/* ------------------------------------------------------------------
+ * Analytics with consent (Google Analytics 4)
+ * Set GA_MEASUREMENT_ID to the property's "G-XXXXXXXXXX" ID to switch
+ * analytics on. While it is empty, no banner is shown and nothing loads.
+ * Nothing is loaded until the visitor accepts; the choice is stored in
+ * localStorage and can be changed from "Cookie settings" in the footer.
+ * ------------------------------------------------------------------ */
+const GA_MEASUREMENT_ID = '';
+const CB_CONSENT_KEY = 'cb-analytics-consent'; // 'granted' | 'denied'
+
+function cbLoadAnalytics() {
+    if (!GA_MEASUREMENT_ID || window.__cbGaLoaded) return;
+    window.__cbGaLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', {
+        ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+        analytics_storage: 'granted'
+    });
+    window.gtag('js', new Date());
+    window.gtag('config', GA_MEASUREMENT_ID, { anonymize_ip: true });
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_MEASUREMENT_ID);
+    document.head.appendChild(s);
+
+    // Count enquiry clicks as events
+    document.addEventListener('click', (e) => {
+        const a = e.target.closest && e.target.closest('a');
+        if (!a) return;
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('https://wa.me/')) window.gtag('event', 'whatsapp_click');
+        else if (href.startsWith('tel:')) window.gtag('event', 'phone_click');
+        else if (href.startsWith('mailto:')) window.gtag('event', 'email_click');
+        else if (href.endsWith('brochure.pdf')) window.gtag('event', 'brochure_download');
+    });
+    if (/\/thank-you\.html$/.test(location.pathname)) window.gtag('event', 'generate_lead');
+}
+
+function cbClearAnalyticsCookies() {
+    const host = location.hostname;
+    const domains = ['', host, '.' + host, '.' + host.split('.').slice(-2).join('.')];
+    document.cookie.split(';').map(c => c.trim().split('=')[0]).filter(name => /^_ga/.test(name)).forEach(name => {
+        domains.forEach(d => {
+            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
+        });
+    });
+}
+
+function cbShowConsentBanner() {
+    if (!GA_MEASUREMENT_ID || document.getElementById('cb-consent')) return;
+    const bar = document.createElement('div');
+    bar.id = 'cb-consent';
+    bar.setAttribute('role', 'dialog');
+    bar.setAttribute('aria-label', 'Cookie consent');
+    bar.className = 'fixed inset-x-0 bottom-0 z-[60] bg-slate-900 text-white shadow-2xl';
+    bar.innerHTML = `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row md:items-center gap-4">
+            <p class="text-sm text-slate-300 flex-1">We use Google Analytics cookies to understand how visitors use this site, only if you allow it. See our <a href="privacy.html" class="underline text-white">Privacy Policy</a>.</p>
+            <div class="flex gap-3 shrink-0">
+                <button type="button" data-consent="denied" class="px-5 py-2.5 rounded-lg border border-slate-500 text-sm font-semibold hover:bg-slate-800">Decline</button>
+                <button type="button" data-consent="granted" class="px-5 py-2.5 rounded-lg bg-primary text-sm font-bold hover:bg-primary-dark">Accept</button>
+            </div>
+        </div>`;
+    bar.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-consent]');
+        if (!btn) return;
+        const choice = btn.getAttribute('data-consent');
+        try { localStorage.setItem(CB_CONSENT_KEY, choice); } catch (err) { /* storage blocked */ }
+        bar.remove();
+        if (choice === 'granted') cbLoadAnalytics();
+        else {
+            cbClearAnalyticsCookies();
+            if (window.__cbGaLoaded) location.reload(); // stop tracking that already started
+        }
+    });
+    document.body.appendChild(bar);
+}
+
+function cbInitConsent() {
+    if (!GA_MEASUREMENT_ID) return;
+    let choice = null;
+    try { choice = localStorage.getItem(CB_CONSENT_KEY); } catch (err) { /* storage blocked */ }
+    if (choice === 'granted') cbLoadAnalytics();
+    else if (choice === 'denied') cbClearAnalyticsCookies();
+    else cbShowConsentBanner();
+    document.addEventListener('click', (e) => {
+        if (e.target.closest && e.target.closest('[data-cookie-settings]')) {
+            e.preventDefault();
+            try { localStorage.removeItem(CB_CONSENT_KEY); } catch (err) { /* ignore */ }
+            cbShowConsentBanner();
+        }
+    });
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', cbInitConsent);
+else cbInitConsent();
