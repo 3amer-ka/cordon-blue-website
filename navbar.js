@@ -193,11 +193,17 @@ class MainFooter extends HTMLElement {
                             <ul class="space-y-4 text-sm lg:text-base">
                                 <li class="flex items-start gap-3">
                                     <span class="material-symbols-outlined text-primary text-xl" aria-hidden="true">&#xF1DB;</span>
-                                    <span class="text-slate-500 dark:text-slate-400">174, Ikorodu Road, Onipanu, Lagos, Nigeria</span>
+                                    <span class="flex flex-col gap-1">
+                                        <span class="text-slate-500 dark:text-slate-400">174, Ikorodu Road, Onipanu, Lagos, Nigeria</span>
+                                        <a href="https://www.google.com/maps?cid=12940631674347827240" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">View on Google &amp; reviews</a>
+                                    </span>
                                 </li>
                                 <li class="flex items-start gap-3">
                                     <span class="material-symbols-outlined text-primary text-xl" aria-hidden="true">&#xF0D4;</span>
-                                    <a href="tel:+2348124141514" class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">+234 812 414 1514</a>
+                                    <span class="flex flex-col gap-1">
+                                        <a href="tel:+2348124141514" class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">+234 812 414 1514</a>
+                                        <a href="tel:+2347075903337" class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">+234 707 590 3337</a>
+                                    </span>
                                 </li>
                                 <li class="flex items-start gap-3">
                                     <span class="material-symbols-outlined text-primary text-xl" aria-hidden="true">&#xE159;</span>
