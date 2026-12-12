@@ -4,12 +4,12 @@
     <meta charset="UTF-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Project Gallery - Cordon Blue Global Services Ltd.</title>
-    <meta name="description" content="Browse our portfolio of landmark construction projects across West Africa including residential, commercial, civil, and industrial developments." />
+    <meta name="description" content="Projects by Cordon Blue Global Services Ltd: MTN CNG daughter stations, Mikano Motors showroom, Gastech CNG mother station, Karameh Industrial City and our design studio work." />
     <link rel="icon" type="image/png" href="./assets/images/logo_header.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/logo_header.png" />
     <link rel="manifest" href="./site.webmanifest" />
     <meta property="og:title" content="Project Gallery - Cordon Blue Global Services Ltd" />
-    <meta property="og:description" content="Discover our portfolio of landmark construction projects across West Africa." />
+    <meta property="og:description" content="Energy infrastructure, commercial renovation and civil works across Nigeria." />
     <meta property="og:image" content="./assets/images/resort-design.jpg" />
     <link rel="preload" href="./assets/fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./assets/fonts/material-symbols-outlined-subset.woff2" as="font" type="font/woff2" crossorigin>
@@ -43,11 +43,11 @@
                             <span class="material-symbols-outlined text-sm" aria-hidden="true">&#xE9B0;</span> Portfolio
                         </div>
                         <h1 class="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white mb-6 tracking-tight leading-tight">Project Gallery</h1>
-                        <p class="text-lg md:text-xl lg:text-2xl text-slate-300 leading-relaxed">Discover our portfolio of landmark construction projects across West Africa, from luxury residences to state-of-the-art commercial hubs.</p>
+                        <p class="text-lg md:text-xl lg:text-2xl text-slate-300 leading-relaxed">Energy infrastructure, commercial renovation and civil works across Nigeria, from full project delivery to specialist packages and design.</p>
                     </div>
                     <div class="flex items-center gap-2 text-sm font-medium text-slate-300 bg-white/5 backdrop-blur px-5 py-3 rounded-full border border-white/10 shrink-0">
                         <span class="material-symbols-outlined text-primary">&#xF1DB;</span>
-                        <span>14 Projects &amp; Counting</span>
+                        <span>15 Featured Projects</span>
                     </div>
                 </div>
             </div>
@@ -59,74 +59,168 @@
                 <!-- Filter Bar -->
                 <div id="project-filters" class="flex flex-wrap gap-2 mb-12 overflow-x-auto pb-2 scrollbar-hide">
                     <button data-filter="all" class="filter-btn px-6 py-2.5 rounded-full bg-primary text-white font-semibold shadow-lg shadow-primary/30 transition-all">All Projects</button>
-                    <button data-filter="residential" class="filter-btn px-6 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark font-semibold hover:border-primary dark:hover:border-primary transition-all">Residential</button>
-                    <button data-filter="commercial" class="filter-btn px-6 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark font-semibold hover:border-primary dark:hover:border-primary transition-all">Commercial</button>
-                    <button data-filter="civil" class="filter-btn px-6 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark font-semibold hover:border-primary dark:hover:border-primary transition-all">Civil</button>
-                    <button data-filter="interior" class="filter-btn px-6 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark font-semibold hover:border-primary dark:hover:border-primary transition-all">Interior</button>
-                    <button data-filter="hospitality" class="filter-btn px-6 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark font-semibold hover:border-primary dark:hover:border-primary transition-all">Hospitality</button>
-                    <button data-filter="industrial" class="filter-btn px-6 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark font-semibold hover:border-primary dark:hover:border-primary transition-all">Industrial</button>
+                    <button data-filter="delivery" class="filter-btn px-6 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark font-semibold hover:border-primary dark:hover:border-primary transition-all">Full Project Delivery</button>
+                    <button data-filter="contribution" class="filter-btn px-6 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark font-semibold hover:border-primary dark:hover:border-primary transition-all">Contributions &amp; Packages</button>
+                    <button data-filter="design" class="filter-btn px-6 py-2.5 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark font-semibold hover:border-primary dark:hover:border-primary transition-all">Design &amp; Interiors</button>
                 </div>
 
                 <!-- Project Grid -->
                 <div id="project-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <div data-category="residential" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+
+                    <div data-category="delivery" class="project-card group-heading flex flex-col pt-4" style="grid-column: 1 / -1">
+                        <h2 class="text-2xl lg:text-3xl font-bold text-slate-900 dark:text-white">Full project delivery</h2>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">Projects Cordon Blue delivered from mobilisation through to handover.</p>
+                    </div>
+
+                    <div data-category="delivery" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
                         <div class="relative aspect-[16/10] overflow-hidden">
                             <picture class="absolute inset-0">
-                                <source srcset="./assets/images/studio-design-1280w.webp 1280w, ./assets/images/studio-design-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
-                                <img src="./assets/images/studio-design.jpg" alt="Modern Studio Design" width="800" height="500" fetchpriority="high" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" />
+                                <img src="./assets/images/mtn-ikeja-layout.jpg" alt="Site layout of the MTN CNG daughter station in Ikeja" width="800" height="500" class="h-full w-full object-contain bg-white p-2" loading="lazy" />
                             </picture>
                             <div class="absolute top-4 left-4">
-                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Residential</span>
+                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Full delivery</span>
                             </div>
                         </div>
                         <div class="p-6">
-                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Modern Studio Design</h2>
-                            <div class="flex items-center gap-2 text-slate-500 text-sm">
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">MTN CNG Daughter Station, Ikeja</h2>
+                            <div class="flex items-center gap-2 text-slate-500 text-sm mb-3">
                                 <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
-                                <span>Design Phase</span>
+                                <span>Ikeja, Lagos · Energy infrastructure</span>
                             </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"><strong class="text-slate-900 dark:text-slate-200">Our role:</strong> Civil and structural works, from mobilisation and setting out through to handover.</p>
                         </div>
                     </div>
 
-                    <div data-category="commercial" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                    <div data-category="delivery" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
                         <div class="relative aspect-[16/10] overflow-hidden">
                             <picture class="absolute inset-0">
-                                <source srcset="./assets/images/admin-tower-1280w.webp 1280w, ./assets/images/admin-tower-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
-                                <img src="./assets/images/admin-tower.jpg" alt="Administrative Tower" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+                                <source srcset="./assets/images/mikano-showroom-1280w.webp 1280w, ./assets/images/mikano-showroom-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
+                                <img src="./assets/images/mikano-showroom.jpg" alt="Mikano Motors showroom interior with mezzanine and generator displays" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
                             </picture>
                             <div class="absolute top-4 left-4">
-                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Commercial</span>
+                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Full delivery</span>
                             </div>
                         </div>
                         <div class="p-6">
-                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Administrative Tower</h2>
-                            <div class="flex items-center gap-2 text-slate-500 text-sm">
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Mikano Motors Showroom</h2>
+                            <div class="flex items-center gap-2 text-slate-500 text-sm mb-3">
                                 <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
-                                <span>Concept</span>
+                                <span>Lagos · Commercial renovation</span>
                             </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"><strong class="text-slate-900 dark:text-slate-200">Our role:</strong> Full showroom renovation and fit-out, keeping the space presentable to visiting clients throughout.</p>
                         </div>
                     </div>
 
-                    <div data-category="civil" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                    <div data-category="delivery" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
                         <div class="relative aspect-[16/10] overflow-hidden">
                             <picture class="absolute inset-0">
-                                <source srcset="./assets/images/polivard-city-1280w.webp 1280w, ./assets/images/polivard-city-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
-                                <img src="./assets/images/polivard-city.jpg" alt="Polivard City Design" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+                                <source srcset="./assets/images/cng-yard-owerri-1280w.webp 1280w, ./assets/images/cng-yard-owerri-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
+                                <img src="./assets/images/cng-yard-owerri.jpg" alt="MTN CNG daughter station yard works in Owerri" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
                             </picture>
                             <div class="absolute top-4 left-4">
-                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Civil</span>
+                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Full delivery</span>
                             </div>
                         </div>
                         <div class="p-6">
-                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Polivard City Design</h2>
-                            <div class="flex items-center gap-2 text-slate-500 text-sm">
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">MTN CNG Daughter Station, Owerri</h2>
+                            <div class="flex items-center gap-2 text-slate-500 text-sm mb-3">
                                 <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
-                                <span>Masterplan</span>
+                                <span>Owerri, Imo State · Energy infrastructure</span>
                             </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"><strong class="text-slate-900 dark:text-slate-200">Our role:</strong> Site civil works for the yard extension, from setting out through to handover.</p>
                         </div>
                     </div>
 
-                    <div data-category="hospitality" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                    <div data-category="delivery" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                        <div class="relative aspect-[16/10] overflow-hidden">
+                            <picture class="absolute inset-0">
+                                <source srcset="./assets/images/cng-yard-asaba-1280w.webp 1280w, ./assets/images/cng-yard-asaba-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
+                                <img src="./assets/images/cng-yard-asaba.jpg" alt="Compacted and graded MTN CNG daughter station yard in Asaba" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+                            </picture>
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Full delivery</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">MTN CNG Daughter Station, Asaba</h2>
+                            <div class="flex items-center gap-2 text-slate-500 text-sm mb-3">
+                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
+                                <span>Asaba, Delta State · Energy infrastructure</span>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"><strong class="text-slate-900 dark:text-slate-200">Our role:</strong> Site civil works for the yard extension, from setting out through to handover.</p>
+                        </div>
+                    </div>
+
+                    <div data-category="contribution" class="project-card group-heading flex flex-col pt-4" style="grid-column: 1 / -1">
+                        <h2 class="text-2xl lg:text-3xl font-bold text-slate-900 dark:text-white">Project contributions &amp; subcontract packages</h2>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">Larger developments where our team led the project management or delivered specific packages and specialist supervision.</p>
+                    </div>
+
+                    <div data-category="contribution" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                        <div class="relative aspect-[16/10] overflow-hidden">
+                            <picture class="absolute inset-0">
+                                <source srcset="./assets/images/gastech-cng-1280w.webp 1280w, ./assets/images/gastech-cng-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
+                                <img src="./assets/images/gastech-cng.jpg" alt="Gastech CNG Mother Station with gas cylinders and infrastructure" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+                            </picture>
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Contribution</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Gastech CNG Mother Station</h2>
+                            <div class="flex items-center gap-2 text-slate-500 text-sm mb-3">
+                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
+                                <span>Ogun State · Energy infrastructure</span>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"><strong class="text-slate-900 dark:text-slate-200">Our role:</strong> Our leadership served as Project Manager from inception to completion while at Mikano Construction (main contractor), directing civil contracts and site execution. Cordon Blue also executed specific civil and drainage packages as subcontractor.</p>
+                        </div>
+                    </div>
+
+                    <div data-category="contribution" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                        <div class="relative aspect-[16/10] overflow-hidden">
+                            <picture class="absolute inset-0">
+                                <source srcset="./assets/images/karameh-industrial-1280w.webp 1280w, ./assets/images/karameh-industrial-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
+                                <img src="./assets/images/karameh-industrial.jpg" alt="Karameh Industrial City aerial view" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+                            </picture>
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Contribution</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Karameh Industrial City</h2>
+                            <div class="flex items-center gap-2 text-slate-500 text-sm mb-3">
+                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
+                                <span>Ogun State · Industrial development</span>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"><strong class="text-slate-900 dark:text-slate-200">Our role:</strong> One year of construction and civil management oversight on selected civil and maintenance packages, plus site logistics, store management and material inventory.</p>
+                        </div>
+                    </div>
+
+                    <div data-category="contribution" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                        <div class="relative aspect-[16/10] overflow-hidden">
+                            <picture class="absolute inset-0">
+                                <img src="./assets/images/koko-beach.jpg" alt="Koko Beach Hotel and Resorts beachfront development" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+                            </picture>
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Contribution</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Koko Beach Hotel &amp; Resorts</h2>
+                            <div class="flex items-center gap-2 text-slate-500 text-sm mb-3">
+                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
+                                <span>Lagos coast · Hospitality</span>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"><strong class="text-slate-900 dark:text-slate-200">Our role:</strong> Specialist works supervision.</p>
+                        </div>
+                    </div>
+
+                    <div data-category="design" class="project-card group-heading flex flex-col pt-4" style="grid-column: 1 / -1">
+                        <h2 class="text-2xl lg:text-3xl font-bold text-slate-900 dark:text-white">Design studio &amp; interiors</h2>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">Concept to construction drawings for hospitality, commercial, residential and mixed-use projects.</p>
+                    </div>
+
+                    <div data-category="design" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
                         <div class="relative aspect-[16/10] overflow-hidden">
                             <picture class="absolute inset-0">
                                 <source srcset="./assets/images/hotel-resort-masterplan-1280w.webp 1280w, ./assets/images/hotel-resort-masterplan-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
@@ -145,7 +239,7 @@
                         </div>
                     </div>
 
-                    <div data-category="hospitality" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                    <div data-category="design" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
                         <div class="relative aspect-[16/10] overflow-hidden">
                             <img src="./assets/images/hotel-design.jpg" alt="Hotel &amp; Resort Design" width="800" height="500" class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
                             <div class="absolute top-4 left-4">
@@ -161,7 +255,7 @@
                         </div>
                     </div>
 
-                    <div data-category="hospitality" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                    <div data-category="design" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
                         <div class="relative aspect-[16/10] overflow-hidden">
                             <picture class="absolute inset-0">
                                 <source srcset="./assets/images/resort-design-2560w.webp 2560w, ./assets/images/resort-design-1280w.webp 1280w, ./assets/images/resort-design-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
@@ -180,64 +274,83 @@
                         </div>
                     </div>
 
-                    <div data-category="interior" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                    <div data-category="design" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
                         <div class="relative aspect-[16/10] overflow-hidden">
                             <picture class="absolute inset-0">
-                                <source srcset="./assets/images/lagos-gaming-1280w.webp 1280w, ./assets/images/lagos-gaming-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
-                                <img src="./assets/images/lagos-gaming.jpg" alt="Center Gaming Bar interior design" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
-                            </picture>
-                            <div class="absolute top-4 left-4">
-                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Interior</span>
-                            </div>
-                        </div>
-                        <div class="p-6">
-                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Center Gaming Bar</h2>
-                            <div class="flex items-center gap-2 text-slate-500 text-sm">
-                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
-                                <span>Lagos Club</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div data-category="civil" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
-                        <div class="relative aspect-[16/10] overflow-hidden">
-                            <picture class="absolute inset-0">
-                                <source srcset="./assets/images/civil-works-1280w.webp 1280w, ./assets/images/civil-works-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
-                                <img src="./assets/images/civil-works.jpg" alt="Civil Works" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+                                <source srcset="./assets/images/polivard-city-1280w.webp 1280w, ./assets/images/polivard-city-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
+                                <img src="./assets/images/polivard-city.jpg" alt="Polivard City Design" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
                             </picture>
                             <div class="absolute top-4 left-4">
                                 <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Civil</span>
                             </div>
                         </div>
                         <div class="p-6">
-                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Civil Works Contracting</h2>
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Polivard City Design</h2>
                             <div class="flex items-center gap-2 text-slate-500 text-sm">
                                 <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
-                                <span>Various Sites</span>
+                                <span>Masterplan</span>
                             </div>
                         </div>
                     </div>
 
-                    <div data-category="industrial" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                    <div data-category="design" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
                         <div class="relative aspect-[16/10] overflow-hidden">
                             <picture class="absolute inset-0">
-                                <source srcset="./assets/images/karameh-industrial-1280w.webp 1280w, ./assets/images/karameh-industrial-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
-                                <img src="./assets/images/karameh-industrial.jpg" alt="Karameh Industrial City aerial view" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+                                <source srcset="./assets/images/admin-tower-1280w.webp 1280w, ./assets/images/admin-tower-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
+                                <img src="./assets/images/admin-tower.jpg" alt="Commercial Tower design" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
                             </picture>
                             <div class="absolute top-4 left-4">
-                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Industrial</span>
+                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Commercial</span>
                             </div>
                         </div>
                         <div class="p-6">
-                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Karameh Industrial City</h2>
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Commercial Tower</h2>
                             <div class="flex items-center gap-2 text-slate-500 text-sm">
                                 <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
-                                <span>Civil Works</span>
+                                <span>Concept</span>
                             </div>
                         </div>
                     </div>
 
-                    <div data-category="interior" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                    <div data-category="design" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                        <div class="relative aspect-[16/10] overflow-hidden">
+                            <picture class="absolute inset-0">
+                                <source srcset="./assets/images/lagos-gaming-1280w.webp 1280w, ./assets/images/lagos-gaming-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
+                                <img src="./assets/images/lagos-gaming.jpg" alt="Lagos Gaming Center interior design" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+                            </picture>
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Interior</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Lagos Gaming Center</h2>
+                            <div class="flex items-center gap-2 text-slate-500 text-sm">
+                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
+                                <span>Lagos · Entertainment interior</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div data-category="design" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
+                        <div class="relative aspect-[16/10] overflow-hidden">
+                            <picture class="absolute inset-0">
+                                <source srcset="./assets/images/studio-design-1280w.webp 1280w, ./assets/images/studio-design-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
+                                <img src="./assets/images/studio-design.jpg" alt="Modern Studio Design" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" />
+                            </picture>
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Residential</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Modern Studio Design</h2>
+                            <div class="flex items-center gap-2 text-slate-500 text-sm">
+                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
+                                <span>Design Phase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div data-category="design" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
                         <div class="relative aspect-[16/10] overflow-hidden">
                             <picture class="absolute inset-0">
                                 <source srcset="./assets/images/kitchen-interior-1280w.webp 1280w, ./assets/images/kitchen-interior-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
@@ -255,82 +368,20 @@
                             </div>
                         </div>
                     </div>
+                </div>
 
-                    <div data-category="civil" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
-                        <div class="relative aspect-[16/10] overflow-hidden">
-                            <picture class="absolute inset-0">
-                                <source srcset="./assets/images/gastech-cng-1280w.webp 1280w, ./assets/images/gastech-cng-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
-                                <img src="./assets/images/gastech-cng.jpg" alt="Gastech CNG Mother Station with gas cylinders and infrastructure" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
-                            </picture>
-                            <div class="absolute top-4 left-4">
-                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Civil</span>
-                            </div>
-                        </div>
-                        <div class="p-6">
-                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Gastech CNG Mother Station</h2>
-                            <div class="flex items-center gap-2 text-slate-500 text-sm">
-                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
-                                <span>Energy Infrastructure</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div data-category="civil" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
-                        <div class="relative aspect-[16/10] overflow-hidden">
-                            <picture class="absolute inset-0">
-                                <source srcset="./assets/images/cng-yard-owerri-1280w.webp 1280w, ./assets/images/cng-yard-owerri-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
-                                <img src="./assets/images/cng-yard-owerri.jpg" alt="CNG Yard construction site in Owerri with rebar and foundation work" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
-                            </picture>
-                            <div class="absolute top-4 left-4">
-                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Civil</span>
-                            </div>
-                        </div>
-                        <div class="p-6">
-                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">CNG Yard for MTN, Owerri</h2>
-                            <div class="flex items-center gap-2 text-slate-500 text-sm">
-                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
-                                <span>Delta State</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div data-category="civil" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
-                        <div class="relative aspect-[16/10] overflow-hidden">
-                            <picture class="absolute inset-0">
-                                <source srcset="./assets/images/cng-yard-asaba-1280w.webp 1280w, ./assets/images/cng-yard-asaba-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
-                                <img src="./assets/images/cng-yard-asaba.jpg" alt="CNG Yard construction site in Asaba with earth moving equipment" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
-                            </picture>
-                            <div class="absolute top-4 left-4">
-                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Civil</span>
-                            </div>
-                        </div>
-                        <div class="p-6">
-                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">CNG Yard for MTN, Asaba</h2>
-                            <div class="flex items-center gap-2 text-slate-500 text-sm">
-                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
-                                <span>Delta State</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div data-category="commercial" class="project-card group flex flex-col bg-white dark:bg-surface-dark rounded-2xl overflow-hidden border border-slate-200 dark:border-border-dark transition-all hover:shadow-2xl hover:-translate-y-1">
-                        <div class="relative aspect-[16/10] overflow-hidden">
-                            <picture class="absolute inset-0">
-                                <source srcset="./assets/images/mikano-showroom-1280w.webp 1280w, ./assets/images/mikano-showroom-640w.webp 640w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" type="image/webp">
-                                <img src="./assets/images/mikano-showroom.jpg" alt="Mikano Motors showroom interior with mezzanine and generator displays" width="800" height="500" class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110" loading="lazy" />
-                            </picture>
-                            <div class="absolute top-4 left-4">
-                                <span class="px-3 py-1 bg-white/90 backdrop-blur rounded text-xs font-bold uppercase tracking-wider text-primary border border-primary/20">Commercial</span>
-                            </div>
-                        </div>
-                        <div class="p-6">
-                            <h2 class="text-xl lg:text-2xl font-bold mb-2 group-hover:text-primary transition-colors text-slate-900 dark:text-white">Mikano Motors Showroom Renovation</h2>
-                            <div class="flex items-center gap-2 text-slate-500 text-sm">
-                                <span class="material-symbols-outlined text-base text-primary">&#xF1DB;</span>
-                                <span>Lagos</span>
-                            </div>
-                        </div>
-                    </div>
+                <!-- Other works -->
+                <div class="mt-16 p-8 lg:p-10 rounded-2xl bg-slate-50 dark:bg-surface-dark/30 border border-slate-200 dark:border-border-dark">
+                    <h2 class="text-2xl lg:text-3xl font-bold text-slate-900 dark:text-white mb-6">Other works fully delivered by our team</h2>
+                    <ul class="grid sm:grid-cols-2 gap-4 text-slate-600 dark:text-slate-400">
+                        <li>Boardroom renovation, Unitrust Insurance, Victoria Island</li>
+                        <li>Branch renovation, Zenith Bank, Abule Egba</li>
+                        <li>RCCG Jesus Embassy zonal headquarters, Meiran, Lagos</li>
+                        <li>Residential apartments supervision, Nigerian Army Engineers, Bonny Camp</li>
+                        <li>Minimah Estate housing works and internal road paving, Ikeja</li>
+                        <li>Private residence renovation, Abuja</li>
+                        <li>Drain duct, Obasanjo Road junction, Ota, Ogun State</li>
+                    </ul>
                 </div>
             </div>
         </section>
@@ -374,7 +425,7 @@
 
                     projectCards.forEach(card => {
                         if (filter === 'all' || card.getAttribute('data-category') === filter) {
-                            card.style.display = 'flex';
+                            card.style.display = card.classList.contains('group-heading') ? 'block' : 'flex';
                             setTimeout(() => {
                                 card.style.opacity = '1';
                                 card.style.transform = 'scale(1)';

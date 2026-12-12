@@ -186,7 +186,7 @@ class MainFooter extends HTMLElement {
                                 </li>
                                 <li class="flex items-start gap-3">
                                     <span class="material-symbols-outlined text-primary text-xl" aria-hidden="true">&#xE159;</span>
-                                    <a href="mailto:cordonblueglobal@gmail.com" class="break-all text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">cordonblueglobal@gmail.com</a>
+                                    <a href="mailto:amer.k@cordonblueglobal.com" class="break-all text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">amer.k@cordonblueglobal.com</a>
                                 </li>
                                 <li class="flex items-start gap-3">
                                     <a href="https://www.linkedin.com/company/cordon-blue-global-services-ltd" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 hover:text-primary transition-colors">
