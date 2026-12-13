@@ -183,6 +183,7 @@ class MainFooter extends HTMLElement {
                             <ul class="space-y-4 text-sm lg:text-base font-medium">
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="why-choose-us.html">Why Choose Us</a></li>
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="contact.html">Contact Us</a></li>
+                                <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="company-credentials.html">Company Credentials</a></li>
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="privacy.html">Privacy Policy</a></li>
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="terms.html">Terms of Service</a></li>
                                 <li><a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="privacy.html#cookies" data-cookie-settings>Cookie settings</a></li>
