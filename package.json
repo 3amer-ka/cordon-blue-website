@@ -4,11 +4,12 @@
   "description": "A professional, modern website for Cordon Blue Global Services Ltd, a leading construction and engineering company in Lagos, Nigeria.",
   "main": "index.js",
   "scripts": {
-    "start": "concurrently \"npm run watch:css\" \"http-server -c-1 -o\"",
+    "start": "npm run watch:css",
     "test": "node navbar.test.js",
     "build:css": "tailwindcss -i ./input.css -o ./assets/output.css --minify",
     "watch:css": "tailwindcss -i ./input.css -o ./assets/output.css --watch",
-    "build": "npm run build:css"
+    "build": "npm run build:css",
+    "serve": "python3 -m http.server 8080"
   },
   "repository": {
     "type": "git",
@@ -23,17 +24,9 @@
   },
   "homepage": "https://github.com/3amer-ka/cordon-blue-website#readme",
   "devDependencies": {
-    "concurrently": "^9.2.1",
-    "http-server": "^14.1.1",
-    "jsdom": "^29.0.2",
-    "puppeteer": "^24.40.0"
-  },
-  "dependencies": {
     "@tailwindcss/container-queries": "^0.1.1",
     "@tailwindcss/forms": "^0.5.11",
-    "firebase-tools": "^15.37.0",
-    "pdf-lib": "^1.17.1",
-    "playwright": "^1.58.2",
+    "jsdom": "^29.0.2",
     "tailwindcss": "^3.4.1"
   }
 }
