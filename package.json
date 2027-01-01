@@ -25,6 +25,7 @@
   "homepage": "https://github.com/3amer-ka/cordon-blue-website#readme",
   "devDependencies": {
     "concurrently": "^9.2.1",
+    "firebase-tools": "^16.0.1",
     "http-server": "^14.1.1",
     "jsdom": "^29.0.2",
     "puppeteer": "^24.40.0"
