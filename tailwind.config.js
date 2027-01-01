@@ -15,8 +15,9 @@ module.exports = {
                 "accent-dark": "#1f2937",
             },
             fontFamily: {
-                "sans": ["Inter", "ui-sans-serif", "system-ui", "sans-serif", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"],
-                "display": ["Inter", "ui-sans-serif", "system-ui", "sans-serif", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"]
+                "sans": ["'DM Sans'", "Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+                "display": ["'Plus Jakarta Sans'", "'DM Sans'", "Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+                "body": ["'DM Sans'", "Inter", "ui-sans-serif", "system-ui", "sans-serif"]
             },
             borderRadius: {
                 "DEFAULT": "0.25rem",
