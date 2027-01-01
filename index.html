@@ -31,13 +31,18 @@
     <link rel="manifest" href="./site.webmanifest" />
 
     <!-- Preload LCP hero image for faster rendering -->
-    <link rel="preload" as="image" imagesrcset="./assets/images/resort-design-2560w.webp 2560w, ./assets/images/resort-design-1920w.webp 1920w, ./assets/images/resort-design-1280w.webp 1280w, ./assets/images/resort-design-640w.webp 640w" imagesizes="100vw" fetchpriority="high" />
+    <link rel="preload" as="image" imagesrcset="./assets/images/resort-design-2560w.webp 2560w, ./assets/images/resort-design-1920w.webp 1920w, ./assets/images/resort-design-1280w.webp 1280w, ./assets/images/resort-design-640w.webp 640w" imagesizes="(max-width: 768px) 100vw, 50vw" fetchpriority="high" />
     <!-- Preload locally hosted critical fonts -->
     <link rel="preload" href="./assets/fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/material-symbols-outlined-subset.woff2" as="font" type="font/woff2" crossorigin />
 
+    <!-- Google Fonts: Plus Jakarta Sans & DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet" />
+
     <!-- Styles -->
-    <link href="./assets/output.css?v=20261213a" rel="stylesheet" />
+    <link href="./assets/output.css?v=20270101a" rel="stylesheet" />
     <style>
         @media (min-width: 1536px) {
             .max-w-7xl {
@@ -61,15 +66,32 @@
             backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.05);
         }
+
+        [data-hairline] {
+            --hairline-plate: #f8fafc;
+            --hairline-hi: #0ea5e1;
+            --hairline-edge: #94a3b8;
+            --hairline-mid: #cbd5e1;
+            --hairline-lo: #e2e8f0;
+            --hairline-stroke: 0.7;
+        }
+
+        .dark [data-hairline] {
+            --hairline-plate: #0f1115;
+            --hairline-hi: #0ea5e1;
+            --hairline-edge: #475569;
+            --hairline-mid: #334155;
+            --hairline-lo: #1e293b;
+        }
     </style>
 
     <!-- Defer JS for performance -->
-    <script src="navbar.js?v=20261213a" defer></script>
+    <script src="navbar.js?v=20270101a" defer></script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "GeneralContractor", "@id": "https://cordonblueglobal.com/#organization", "name": "Cordon Blue Global Services Ltd", "url": "https://cordonblueglobal.com/", "logo": "https://cordonblueglobal.com/assets/images/logo_header.png", "image": "https://cordonblueglobal.com/assets/images/projects/mikano-p-008-017.jpg", "description": "Lagos-based construction and project management company delivering CNG energy infrastructure, civil works, commercial renovation and architectural design across Nigeria.", "foundingDate": "2022-06-15", "identifier": {"@type": "PropertyValue", "propertyID": "CAC RC", "value": "1941741"}, "telephone": "+2348124141514", "email": "amer.k@cordonblueglobal.com", "address": {"@type": "PostalAddress", "streetAddress": "174 Ikorodu Road, Onipanu", "addressLocality": "Lagos", "addressRegion": "Lagos", "addressCountry": "NG"}, "areaServed": [{"@type": "State", "name": "Lagos"}, {"@type": "State", "name": "Ogun"}, {"@type": "State", "name": "Imo"}, {"@type": "State", "name": "Delta"}, {"@type": "City", "name": "Abuja"}], "sameAs": ["https://www.google.com/maps?cid=12940631674347827240", "https://www.linkedin.com/company/cordon-blue-global-services-ltd"], "knowsAbout": ["Project management", "Civil contracting", "CNG station construction", "Commercial renovation", "Facility management", "Architectural design", "Procurement and supply"], "hasMap": "https://www.google.com/maps?cid=12940631674347827240", "contactPoint": [{"@type": "ContactPoint", "telephone": "+2348124141514", "contactType": "customer service", "areaServed": "NG", "availableLanguage": ["English"]}, {"@type": "ContactPoint", "telephone": "+2347075903337", "contactType": "customer service", "areaServed": "NG", "availableLanguage": ["English"]}]}</script>
 </head>
 
 <body
-    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-200 font-display transition-colors duration-300">
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-200 font-body transition-colors duration-300">
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBKV9K75" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
@@ -89,62 +111,90 @@
         class="sticky top-0 z-50 w-full border-b border-slate-200/60 dark:border-white/5 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-xl block"></main-header>
 
     <main id="main-content">
-        <!-- Hero Section -->
-        <section class="relative h-[650px] md:h-[850px] flex items-center justify-center overflow-hidden"
-            aria-label="Hero">
-            <div class="absolute inset-0 z-0">
-                <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/60 to-transparent z-10"
-                    aria-hidden="true"></div>
-                <picture>
-                    <source srcset="
-                    ./assets/images/resort-design-2560w.webp 2560w,
-                    ./assets/images/resort-design-1920w.webp 1920w,
-                    ./assets/images/resort-design-1280w.webp 1280w,
-                    ./assets/images/resort-design-640w.webp 640w" sizes="100vw" type="image/webp" />
-                    <img src="./assets/images/resort-design-optimized.jpg"
-                        alt="Modern luxury resort building with glass facade"
-                        class="h-full w-full object-cover object-center transition-transform duration-1000 hover:scale-105"
-                        fetchpriority="high" loading="eager" width="2560" height="1440" />
-                </picture>
-            </div>
-            <div class="relative z-20 w-full px-6 md:px-12 lg:px-16 xl:px-24 text-left">
-                <div class="max-w-5xl xl:max-w-7xl space-y-8">
-                    <h1
-                        class="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-black leading-none tracking-tighter uppercase">
-                        IMAGINE.<br />BUILD.<br /><span
-                            class="text-primary drop-shadow-[0_10px_20px_rgba(14,165,233,0.3)]">SUCCEED.</span>
-                    </h1>
-                    <p
-                        class="text-slate-200 text-base sm:text-lg md:text-xl lg:text-2xl xl:text-3xl font-medium max-w-3xl leading-relaxed opacity-90">
-                        Construction &bull; Project Management &bull; Civil Contracting &bull;
-                        Architectural Design &bull; Facility Management
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-4 md:gap-6 pt-4 justify-start">
-                        <a href="projects.html"
-                            class="px-8 md:px-12 py-4 md:py-5 bg-primary text-white font-bold rounded-xl hover:scale-105 active:scale-95 transition-all text-base md:text-xl shadow-xl shadow-primary/25 text-center">
-                            View Portfolio
-                        </a>
-                        <a href="contact.html"
-                            class="px-8 md:px-12 py-4 md:py-5 bg-white/10 backdrop-blur-md border border-white/20 text-white font-bold rounded-xl hover:bg-white/20 active:scale-95 transition-all text-base md:text-xl text-center">
-                            Start Your Project
-                        </a>
+        <!-- Hero Section — Split Layout -->
+        <section class="relative bg-background-light dark:bg-background-dark overflow-hidden" aria-label="Hero">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 lg:py-36">
+                <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                    <!-- Text Column -->
+                    <div class="space-y-8 max-w-xl">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-semibold tracking-wide">
+                            <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                            Lagos &bull; Ogun &bull; Imo &bull; Delta &bull; Abuja
+                        </div>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-[1.05] tracking-tight text-slate-900 dark:text-white font-display">
+                            We build what<br />Nigeria <span class="text-primary">needs next.</span>
+                        </h1>
+                        <p class="text-lg lg:text-xl text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Construction, project management and architectural design — from CNG energy infrastructure to commercial renovation, delivered on time across five states.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                            <a href="projects.html"
+                                class="px-8 py-4 bg-primary text-white font-bold rounded-xl hover:bg-primary-dark active:scale-[0.98] transition-all text-base shadow-lg shadow-primary/20 text-center">
+                                View Our Work
+                            </a>
+                            <a href="contact.html"
+                                class="px-8 py-4 bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark text-slate-900 dark:text-white font-bold rounded-xl hover:border-primary/50 active:scale-[0.98] transition-all text-base text-center">
+                                Start a Project
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Image Column -->
+                    <div class="relative">
+                        <div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl ring-1 ring-slate-200/50 dark:ring-white/10">
+                            <picture>
+                                <source srcset="
+                                    ./assets/images/resort-design-2560w.webp 2560w,
+                                    ./assets/images/resort-design-1920w.webp 1920w,
+                                    ./assets/images/resort-design-1280w.webp 1280w,
+                                    ./assets/images/resort-design-640w.webp 640w" sizes="(max-width: 768px) 100vw, 50vw" type="image/webp" />
+                                <img src="./assets/images/resort-design-optimized.jpg"
+                                    alt="Modern luxury resort building with glass facade"
+                                    class="h-full w-full object-cover object-center"
+                                    fetchpriority="high" loading="eager" width="2560" height="1440" />
+                            </picture>
+                        </div>
+                        <!-- Floating Stat Card -->
+                        <div class="absolute -bottom-6 -left-4 sm:-left-8 bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-2xl shadow-xl p-5 sm:p-6 hidden sm:block">
+                            <div class="text-3xl font-extrabold text-primary font-display">15+</div>
+                            <div class="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-0.5">Projects Delivered</div>
+                        </div>
+                        <!-- Floating Location Card -->
+                        <div class="absolute -top-4 -right-4 sm:-right-8 bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-2xl shadow-xl p-5 sm:p-6 hidden sm:block">
+                            <div class="text-3xl font-extrabold text-slate-900 dark:text-white font-display">5</div>
+                            <div class="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-0.5">States &amp; FCT</div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Trust Bar -->
+        <section class="py-10 border-y border-slate-200/80 dark:border-border-dark bg-white/50 dark:bg-surface-dark/50" aria-label="Trusted by">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <p class="text-center text-sm font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-widest mb-8">Trusted by industry leaders</p>
+                <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-6">
+                    <span class="text-lg font-bold text-slate-400 dark:text-slate-500 tracking-wide">MTN Nigeria</span>
+                    <span class="text-lg font-bold text-slate-400 dark:text-slate-500 tracking-wide">Gastech</span>
+                    <span class="text-lg font-bold text-slate-400 dark:text-slate-500 tracking-wide">Mikano</span>
+                    <span class="text-lg font-bold text-slate-400 dark:text-slate-500 tracking-wide">Nigerian Army</span>
+                    <span class="text-lg font-bold text-slate-400 dark:text-slate-500 tracking-wide">RCCG</span>
+                    <span class="text-lg font-bold text-slate-400 dark:text-slate-500 tracking-wide">Unitrust</span>
+                </div>
+            </div>
+        </section>
+
         <!-- About Us Section -->
-        <section class="py-32 bg-background-light dark:bg-background-dark relative" id="about"
+        <section class="py-24 lg:py-32 bg-background-light dark:bg-background-dark relative" id="about"
             aria-labelledby="about-heading">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid lg:grid-cols-2 gap-16 items-center">
                     <div class="space-y-8">
-                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-bold uppercase tracking-widest"
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-semibold tracking-wide"
                             role="doc-subtitle">
                             <span class="material-symbols-outlined text-sm" aria-hidden="true">&#xE88E;</span> About Us
                         </div>
                         <h2 id="about-heading"
-                            class="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-900 dark:text-white leading-tight">
+                            class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white leading-tight font-display tracking-tight">
                             Excellence in Every <span class="text-primary">Foundation</span></h2>
                         <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
                             Cordon Blue Global Services Ltd is a construction and project management company
@@ -165,23 +215,9 @@
                             relationships — many of our partnerships, including those with Unitrust, RCCG and the
                             Nigerian Army, span multiple projects over several years.
                         </p>
-                        <div class="grid grid-cols-2 gap-12 pt-6">
-                            <article class="border-l-4 border-primary pl-6">
-                                <div class="text-4xl font-bold text-slate-900 dark:text-white"
-                                    aria-label="15 featured projects">15</div>
-                                <div class="text-xs lg:text-sm font-bold text-slate-500 uppercase tracking-widest mt-1">Featured
-                                    Projects</div>
-                            </article>
-                            <article class="border-l-4 border-primary pl-6">
-                                <div class="text-4xl font-bold text-slate-900 dark:text-white"
-                                    aria-label="Active in 4 states and the FCT">5</div>
-                                <div class="text-xs lg:text-sm font-bold text-slate-500 uppercase tracking-widest mt-1">States &amp;
-                                    FCT</div>
-                            </article>
-                        </div>
                     </div>
                     <figure class="relative">
-                        <div class="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl ring-1 ring-white/10">
+                        <div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl ring-1 ring-slate-200/50 dark:ring-white/10">
                             <picture>
                                 <source srcset="
                                 ./assets/images/civil-works-1280w.webp 1280w,
@@ -191,176 +227,212 @@
                                     class="h-full w-full object-cover object-center" width="1280" height="1600" />
                             </picture>
                         </div>
-                        <figcaption
-                            class="absolute -bottom-8 -left-8 bg-primary p-10 rounded-3xl shadow-2xl shadow-primary/30 hidden sm:block border-4 border-background-light dark:border-background-dark"
-                            aria-label="Construction icon">
-                            <span class="material-symbols-outlined text-white text-3xl"
-                                aria-hidden="true">&#xF10B;</span>
-                        </figcaption>
                     </figure>
+                </div>
+                <!-- Stat Cards Grid -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20">
+                    <div class="bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-2xl p-6 text-center">
+                        <div class="text-3xl lg:text-4xl font-extrabold text-primary font-display">15+</div>
+                        <div class="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-2">Featured Projects</div>
+                    </div>
+                    <div class="bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-2xl p-6 text-center">
+                        <div class="text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white font-display">5</div>
+                        <div class="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-2">States &amp; FCT</div>
+                    </div>
+                    <div class="bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-2xl p-6 text-center">
+                        <div class="text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white font-display">6+</div>
+                        <div class="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-2">Enterprise Clients</div>
+                    </div>
+                    <div class="bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-2xl p-6 text-center">
+                        <div class="text-3xl lg:text-4xl font-extrabold text-primary font-display">2022</div>
+                        <div class="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-2">Established</div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- Our Services Section -->
-        <section class="py-32 bg-slate-100/50 dark:bg-surface-dark border-y border-slate-200 dark:border-white/5"
+        <section class="py-24 lg:py-32 bg-slate-50 dark:bg-surface-dark/30 border-y border-slate-200/80 dark:border-border-dark"
             id="services" aria-labelledby="services-heading">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center max-w-3xl mx-auto mb-20">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-semibold tracking-wide mb-6">
+                        What We Do
+                    </div>
                     <h2 id="services-heading"
-                        class="text-2xl md:text-3xl lg:text-4xl font-bold mb-6 text-slate-900 dark:text-white tracking-tight">Our
+                        class="text-3xl md:text-4xl lg:text-5xl font-extrabold mb-6 text-slate-900 dark:text-white tracking-tight font-display">Our
                         Core Services</h2>
-                    <p class="text-slate-600 dark:text-slate-400 text-lg">Comprehensive construction and engineering
-                        solutions tailored to meet the most demanding project requirements. From concept to completion,
-                        we deliver measurable results on schedule and within budget.</p>
+                    <p class="text-slate-600 dark:text-slate-400 text-lg leading-relaxed">Comprehensive construction and engineering
+                        solutions, from concept to completion.</p>
                 </div>
-                <div class="grid md:grid-cols-3 gap-10">
+                <div class="grid md:grid-cols-3 gap-8">
                     <!-- Service 1 -->
                     <article
-                        class="group bg-white dark:bg-background-dark/50 p-10 rounded-3xl shadow-sm border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
-                        <div class="w-20 h-20 bg-slate-100 dark:bg-surface-dark rounded-2xl flex items-center justify-center mb-10 group-hover:bg-primary group-hover:scale-110 transition-all text-primary group-hover:text-white shadow-inner"
+                        class="group bg-white dark:bg-background-dark border border-slate-200 dark:border-border-dark p-8 lg:p-10 rounded-2xl hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+                        <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6 text-primary"
                             aria-hidden="true">
-                            <span class="material-symbols-outlined text-4xl">&#xF030;</span>
+                            <span class="material-symbols-outlined text-3xl">&#xF030;</span>
                         </div>
-                        <h3 class="text-2xl lg:text-3xl font-bold mb-5 text-slate-900 dark:text-white">Civil Contracting</h3>
-                        <p class="text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
+                        <h3 class="text-xl lg:text-2xl font-bold mb-4 text-slate-900 dark:text-white font-display">Civil Contracting</h3>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
                             Structural and civil works across energy, industrial and commercial sectors — including
                             CNG station infrastructure, industrial parks, roads and drainage. We handle ground-up
                             construction, structural reinforcement and site development with rigorous quality control
-                            at every phase. Our portfolio includes CNG yards, industrial parks, generator
-                            station foundations and commercial facility upgrades delivered safely and on schedule.
+                            at every phase.
                         </p>
-                        <a class="text-primary font-bold inline-flex items-center gap-2 group-hover:gap-4 transition-all"
+                        <a class="text-primary font-semibold inline-flex items-center gap-2 group-hover:gap-3 transition-all text-sm"
                             href="services.html">
-                            Learn More <span class="material-symbols-outlined text-sm font-black"
+                            Learn More <span class="material-symbols-outlined text-sm"
                                 aria-hidden="true">&#xE5C8;</span>
                         </a>
                     </article>
                     <!-- Service 2 -->
                     <article
-                        class="group bg-white dark:bg-background-dark/50 p-10 rounded-3xl shadow-sm border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
-                        <div class="w-20 h-20 bg-slate-100 dark:bg-surface-dark rounded-2xl flex items-center justify-center mb-10 group-hover:bg-primary group-hover:scale-110 transition-all text-primary group-hover:text-white shadow-inner"
+                        class="group bg-white dark:bg-background-dark border border-slate-200 dark:border-border-dark p-8 lg:p-10 rounded-2xl hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+                        <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6 text-primary"
                             aria-hidden="true">
-                            <span class="material-symbols-outlined text-4xl">&#xEA3D;</span>
+                            <span class="material-symbols-outlined text-3xl">&#xEA3D;</span>
                         </div>
-                        <h3 class="text-2xl lg:text-3xl font-bold mb-5 text-slate-900 dark:text-white">Project Management</h3>
-                        <p class="text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
+                        <h3 class="text-xl lg:text-2xl font-bold mb-4 text-slate-900 dark:text-white font-display">Project Management</h3>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
                             End-to-end delivery under certified project management discipline. We own scope, schedule,
                             budget, risk and stakeholder communication from pre-design through handover. Our transparent
-                            reporting keeps clients informed with real data at every milestone. Whether coordinating
-                            subcontractors on a multi-phase industrial build or managing a fast-track commercial
-                            renovation, we ensure accountability and cost control from day one.
+                            reporting keeps clients informed with real data at every milestone.
                         </p>
-                        <a class="text-primary font-bold inline-flex items-center gap-2 group-hover:gap-4 transition-all"
+                        <a class="text-primary font-semibold inline-flex items-center gap-2 group-hover:gap-3 transition-all text-sm"
                             href="services.html">
-                            Learn More <span class="material-symbols-outlined text-sm font-black"
+                            Learn More <span class="material-symbols-outlined text-sm"
                                 aria-hidden="true">&#xE5C8;</span>
                         </a>
                     </article>
                     <!-- Service 3 -->
                     <article
-                        class="group bg-white dark:bg-background-dark/50 p-10 rounded-3xl shadow-sm border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
-                        <div class="w-20 h-20 bg-slate-100 dark:bg-surface-dark rounded-2xl flex items-center justify-center mb-10 group-hover:bg-primary group-hover:scale-110 transition-all text-primary group-hover:text-white shadow-inner"
+                        class="group bg-white dark:bg-background-dark border border-slate-200 dark:border-border-dark p-8 lg:p-10 rounded-2xl hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+                        <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6 text-primary"
                             aria-hidden="true">
-                            <span class="material-symbols-outlined text-4xl">&#xE90F;</span>
+                            <span class="material-symbols-outlined text-3xl">&#xE90F;</span>
                         </div>
-                        <h3 class="text-2xl lg:text-3xl font-bold mb-5 text-slate-900 dark:text-white">Architectural Design</h3>
-                        <p class="text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
+                        <h3 class="text-xl lg:text-2xl font-bold mb-4 text-slate-900 dark:text-white font-display">Architectural Design</h3>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
                             Concept through construction-ready documentation for hospitality, commercial, residential
-                            and mixed-use developments, with full 3D visualisation. Our design team creates spaces that
-                            balance aesthetics with structural integrity and regulatory compliance,
-                            delivering photorealistic renders that let stakeholders experience the finished
-                            product before groundbreaking begins.
+                            and mixed-use developments, with full 3D visualisation. Our designs balance aesthetics
+                            with structural integrity and regulatory compliance.
                         </p>
-                        <a class="text-primary font-bold inline-flex items-center gap-2 group-hover:gap-4 transition-all"
+                        <a class="text-primary font-semibold inline-flex items-center gap-2 group-hover:gap-3 transition-all text-sm"
                             href="services.html">
-                            Learn More <span class="material-symbols-outlined text-sm font-black"
+                            Learn More <span class="material-symbols-outlined text-sm"
                                 aria-hidden="true">&#xE5C8;</span>
                         </a>
                     </article>
+                </div>
+
+                <!-- Hairline Hub Figure -->
+                <div class="mt-16 max-w-md mx-auto opacity-60 dark:opacity-40">
+                    <div id="hairline-hub" aria-hidden="true"></div>
                 </div>
             </div>
         </section>
 
         <!-- Featured Projects Gallery -->
-        <section class="py-32 bg-background-light dark:bg-background-dark" id="projects"
+        <section class="py-24 lg:py-32 bg-background-light dark:bg-background-dark" id="projects"
             aria-labelledby="projects-heading">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8">
-                    <div class="max-w-2xl">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-8">
+                    <div class="max-w-xl">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-semibold tracking-wide mb-6">
+                            Portfolio
+                        </div>
                         <h2 id="projects-heading"
-                            class="text-2xl md:text-3xl lg:text-4xl font-bold mb-6 text-slate-900 dark:text-white tracking-tight">
+                            class="text-3xl md:text-4xl lg:text-5xl font-extrabold mb-4 text-slate-900 dark:text-white tracking-tight font-display">
                             Featured Projects</h2>
-                        <p class="text-slate-600 dark:text-slate-400 text-lg">Built work for MTN Nigeria, Mikano International and Gastech:
-                            CNG energy infrastructure, commercial renovation and civil works delivered on live sites.</p>
+                        <p class="text-slate-600 dark:text-slate-400 text-lg leading-relaxed">CNG energy infrastructure, commercial renovation and civil works delivered for industry leaders.</p>
                     </div>
                     <a href="projects.html"
-                        class="bg-white dark:bg-surface-dark text-slate-900 dark:text-white border border-slate-200 dark:border-white/5 px-6 py-3 rounded-xl font-bold text-base lg:text-lg flex items-center gap-3 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all shadow-md">
-                        Explore Full Gallery <span class="material-symbols-outlined text-primary"
-                            aria-hidden="true">&#xE9B0;</span>
+                        class="shrink-0 bg-white dark:bg-surface-dark text-slate-900 dark:text-white border border-slate-200 dark:border-border-dark px-6 py-3 rounded-xl font-semibold text-sm flex items-center gap-2 hover:border-primary/50 transition-all shadow-sm">
+                        View All Projects <span class="material-symbols-outlined text-primary text-base"
+                            aria-hidden="true">&#xE5C8;</span>
                     </a>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <a href="project-mtn-ikeja.html" class="group relative block aspect-[4/3] rounded-3xl overflow-hidden shadow-xl ring-1 ring-slate-200 dark:ring-white/10">
-                        <picture>
-                            <source srcset="./assets/images/projects/ikeja-ikeja-plan-1280w.webp 1280w, ./assets/images/projects/ikeja-ikeja-plan-640w.webp 640w" sizes="(max-width: 768px) 100vw, 33vw" type="image/webp" />
-                            <img src="./assets/images/projects/ikeja-ikeja-plan.jpg" alt="Site layout of the MTN CNG daughter station in Ikeja" loading="lazy" class="h-full w-full object-contain bg-white" width="800" height="600" />
-                        </picture>
-                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/95 via-slate-950/70 to-transparent p-6 lg:p-8 pt-16">
-                            <h3 class="text-white text-xl lg:text-2xl font-bold">MTN CNG Daughter Station, Ikeja</h3>
-                            <p class="text-primary-light font-medium mt-1">Full delivery &bull; Ikeja, Lagos</p>
+                    <!-- Project Card 1 -->
+                    <a href="project-mtn-ikeja.html" class="group block bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-2xl overflow-hidden hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <picture>
+                                <source srcset="./assets/images/projects/ikeja-ikeja-plan-1280w.webp 1280w, ./assets/images/projects/ikeja-ikeja-plan-640w.webp 640w" sizes="(max-width: 768px) 100vw, 33vw" type="image/webp" />
+                                <img src="./assets/images/projects/ikeja-ikeja-plan.jpg" alt="Site layout of the MTN CNG daughter station in Ikeja" loading="lazy" class="h-full w-full object-contain bg-white group-hover:scale-105 transition-transform duration-500" width="800" height="600" />
+                            </picture>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white font-display">MTN CNG Daughter Station, Ikeja</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Full delivery &bull; Ikeja, Lagos</p>
                         </div>
                     </a>
-                    <a href="project-mikano-motors-showroom.html" class="group relative block aspect-[4/3] rounded-3xl overflow-hidden shadow-xl ring-1 ring-slate-200 dark:ring-white/10">
-                        <picture>
-                            <source srcset="./assets/images/projects/mikano-p-008-017-1280w.webp 1280w, ./assets/images/projects/mikano-p-008-017-640w.webp 640w" sizes="(max-width: 768px) 100vw, 33vw" type="image/webp" />
-                            <img src="./assets/images/projects/mikano-p-008-017.jpg" alt="Mikano Motors showroom after renovation" loading="lazy" class="h-full w-full object-cover object-center group-hover:scale-110 transition-transform duration-700" width="800" height="600" />
-                        </picture>
-                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/95 via-slate-950/70 to-transparent p-6 lg:p-8 pt-16">
-                            <h3 class="text-white text-xl lg:text-2xl font-bold">Mikano Motors Showroom</h3>
-                            <p class="text-primary-light font-medium mt-1">Full delivery &bull; Lagos</p>
+                    <!-- Project Card 2 -->
+                    <a href="project-mikano-motors-showroom.html" class="group block bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-2xl overflow-hidden hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <picture>
+                                <source srcset="./assets/images/projects/mikano-p-008-017-1280w.webp 1280w, ./assets/images/projects/mikano-p-008-017-640w.webp 640w" sizes="(max-width: 768px) 100vw, 33vw" type="image/webp" />
+                                <img src="./assets/images/projects/mikano-p-008-017.jpg" alt="Mikano Motors showroom after renovation" loading="lazy" class="h-full w-full object-cover object-center group-hover:scale-105 transition-transform duration-500" width="800" height="600" />
+                            </picture>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white font-display">Mikano Motors Showroom</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Full delivery &bull; Lagos</p>
                         </div>
                     </a>
-                    <a href="project-gastech-cng-mother-station.html" class="group relative block aspect-[4/3] rounded-3xl overflow-hidden shadow-xl ring-1 ring-slate-200 dark:ring-white/10">
-                        <picture>
-                            <source srcset="./assets/images/projects/gastech-p-005-004-1280w.webp 1280w, ./assets/images/projects/gastech-p-005-004-640w.webp 640w" sizes="(max-width: 768px) 100vw, 33vw" type="image/webp" />
-                            <img src="./assets/images/projects/gastech-p-005-004.jpg" alt="Gastech CNG Mother Station" loading="lazy" class="h-full w-full object-cover object-center group-hover:scale-110 transition-transform duration-700" width="800" height="600" />
-                        </picture>
-                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/95 via-slate-950/70 to-transparent p-6 lg:p-8 pt-16">
-                            <h3 class="text-white text-xl lg:text-2xl font-bold">Gastech CNG Mother Station</h3>
-                            <p class="text-primary-light font-medium mt-1">Project management &bull; Ogun State</p>
+                    <!-- Project Card 3 -->
+                    <a href="project-gastech-cng-mother-station.html" class="group block bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-2xl overflow-hidden hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <picture>
+                                <source srcset="./assets/images/projects/gastech-p-005-004-1280w.webp 1280w, ./assets/images/projects/gastech-p-005-004-640w.webp 640w" sizes="(max-width: 768px) 100vw, 33vw" type="image/webp" />
+                                <img src="./assets/images/projects/gastech-p-005-004.jpg" alt="Gastech CNG Mother Station" loading="lazy" class="h-full w-full object-cover object-center group-hover:scale-105 transition-transform duration-500" width="800" height="600" />
+                            </picture>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white font-display">Gastech CNG Mother Station</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Project management &bull; Ogun State</p>
                         </div>
                     </a>
                 </div>
             </div>
         </section>
 
-        <!-- CTA Section -->
-        <section class="py-24 bg-primary relative overflow-hidden" aria-labelledby="cta-heading">
-            <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"
-                aria-hidden="true"></div>
-            <div class="absolute bottom-0 left-0 w-64 h-64 bg-slate-950/20 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"
-                aria-hidden="true"></div>
-            <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
-                <h2 id="cta-heading"
-                    class="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-6 tracking-tight leading-tight">Ready to start
-                    your next<br /><span class="text-sky-100/80">ambitious project?</span></h2>
-                <p class="text-sky-100/80 text-lg max-w-2xl mx-auto mb-10">Trusted by MTN Nigeria, Gastech, Mikano and the Nigerian Army. Let our experienced team bring your vision to life.</p>
-                <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
-                    <a class="w-full sm:w-auto px-10 py-5 bg-white text-primary font-black rounded-2xl hover:scale-105 active:scale-95 transition-all text-base lg:text-lg flex items-center justify-center gap-3 shadow-2xl"
-                        href="tel:+2348124141514">
-                        <span class="material-symbols-outlined" aria-hidden="true">&#xF0D4;</span> Call +234 812 414 1514
-                    </a>
-                    <a class="w-full sm:w-auto px-10 py-5 bg-slate-950 text-white font-black rounded-2xl hover:bg-slate-900 active:scale-95 transition-all text-base lg:text-lg flex items-center justify-center gap-3 shadow-2xl"
-                        href="mailto:amer.k@cordonblueglobal.com">
-                        <span class="material-symbols-outlined" aria-hidden="true">&#xE159;</span> Email Us
-                    </a>
+        <!-- CTA Section — Rounded Card -->
+        <section class="py-16 lg:py-20 bg-background-light dark:bg-background-dark" aria-labelledby="cta-heading">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-primary rounded-3xl px-8 py-16 md:px-16 md:py-20 text-center relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"
+                        aria-hidden="true"></div>
+                    <div class="absolute bottom-0 left-0 w-48 h-48 bg-slate-950/20 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"
+                        aria-hidden="true"></div>
+                    <div class="relative z-10">
+                        <h2 id="cta-heading"
+                            class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white mb-4 tracking-tight font-display">Ready to build?</h2>
+                        <p class="text-sky-100/80 text-lg max-w-xl mx-auto mb-10">Trusted by MTN Nigeria, Gastech, Mikano and the Nigerian Army. Let our team bring your vision to life.</p>
+                        <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                            <a class="w-full sm:w-auto px-8 py-4 bg-white text-primary font-bold rounded-xl hover:bg-slate-50 active:scale-[0.98] transition-all text-base flex items-center justify-center gap-2 shadow-lg"
+                                href="tel:+2348124141514">
+                                <span class="material-symbols-outlined text-xl" aria-hidden="true">&#xF0D4;</span> +234 812 414 1514
+                            </a>
+                            <a class="w-full sm:w-auto px-8 py-4 bg-slate-950/80 text-white font-bold rounded-xl hover:bg-slate-900 active:scale-[0.98] transition-all text-base flex items-center justify-center gap-2 shadow-lg"
+                                href="mailto:amer.k@cordonblueglobal.com">
+                                <span class="material-symbols-outlined text-xl" aria-hidden="true">&#xE159;</span> Email Us
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
     <main-footer></main-footer>
+
+    <!-- Hairline interactive figure -->
+    <script type="module">
+        import { hub } from './assets/js/hairline.js';
+        const el = document.getElementById('hairline-hub');
+        if (el) hub(el, { play: true, intensity: 0.6 });
+    </script>
 </body>
 
 </html>
