@@ -113,14 +113,14 @@ async function runTests() {
         let contactInfo = footerElement.querySelector('address');
         assert.ok(contactInfo.textContent.includes('174, Ikorodu Road, Onipanu, Lagos, Nigeria'), "Address should be present");
         assert.ok(contactInfo.textContent.includes('+234 812 414 1514'), "Phone number should be present");
-        assert.ok(contactInfo.textContent.includes('cordonblueglobal@gmail.com'), "Email should be present");
+        assert.ok(contactInfo.textContent.includes('amer.k@cordonblueglobal.com'), "Email should be present");
         console.log("✅ Test 9 Passed: Contact information accuracy");
 
 
         // Test 10: MainFooter company links
         let companyLinks = footerElement.querySelectorAll('nav[aria-label="Company Links"] a');
-        let expectedCompanyLinks = ['Why Choose Us', 'Contact Us', 'Privacy Policy', 'Terms of Service'];
-        assert.strictEqual(companyLinks.length, 4, "There should be exactly 4 company links");
+        let expectedCompanyLinks = ['Why Choose Us', 'Contact Us', 'Company Credentials', 'Privacy Policy', 'Terms of Service', 'Cookie settings'];
+        assert.strictEqual(companyLinks.length, 6, "There should be exactly 6 company links");
         for (let i = 0; i < expectedCompanyLinks.length; i++) {
             assert.strictEqual(companyLinks[i].textContent.trim(), expectedCompanyLinks[i], `Company link ${i} should be ${expectedCompanyLinks[i]}`);
         }
@@ -136,7 +136,7 @@ async function runTests() {
         // Test 12: MainFooter company description
         let companyDesc = footerElement.querySelector('p.text-slate-500');
         assert.ok(companyDesc, "Company description should be present");
-        assert.ok(companyDesc.textContent.includes('A premier construction firm dedicated to transforming architectural visions'), "Company description text should match");
+        assert.ok(companyDesc.textContent.includes('A Lagos-based construction and project management company'), "Company description text should match");
         console.log("✅ Test 12 Passed: Company description text");
 
     } catch (error) {
